@@ -1,3 +1,12 @@
+# QA History
+
+| Version | Date       | Team Member | Summary                                      |
+|---------|------------|-------------|----------------------------------------------|
+| v1.0    | 2024-01-01 | hieu-jan     | Summary of QA Process or highlights important things   |
+
+
+# QA Script
+
 ## A. Installation, Update, and Uninstallation
 ### 1. Users install app
 - [ ] :key: Test for clear user installation instructions.

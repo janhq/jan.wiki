@@ -52,8 +52,8 @@
 - [ ] :key: Validate that there is appropriate error handling and messaging if the assistant fails to respond.
 - [ ] Test assistant's ability to maintain context over multiple exchanges.
 - [ ] :key: Check the `create new chat` button works correctly
-- [ ] Confirm that changing `models` mid-thread the app can still handle it.
-- [ ] Check that changing `instructions` mid-thread the app can still handle it.
+- [ ] Confirm that by changing `models` mid-thread the app can still handle it.
+- [ ] Check that by changing `instructions` mid-thread the app can still handle it.
 - [ ] Check the `regenerate` button renews the response.
 - [ ] Check the `Instructions` update correctly after the user updates it midway.
 
@@ -66,8 +66,8 @@
 - [ ] Verify if there is a revert option to go back to previous settings after changes are made.
 - [ ] Test for user feedback or confirmation after saving changes to settings.
 - [ ] Check the maximum and minimum limits of the adjustable parameters and how they affect the assistant's responses.
-- [ ] :key: Validate user permissions for who can change settings and persist them.
-- [ ] :key: Ensure that users switching between threads with different models, the app can handle it.
+- [ ] :key: Validate user permissions for those who can change settings and persist them.
+- [ ] :key: Ensure that users switch between threads with different models, the app can handle it.
 
 ### 3. Users can click on a history thread
 - [ ] Test the ability to click on any thread in the history panel.

@@ -2,7 +2,7 @@
 
 | Version | Date       | Team Member | Summary                                      |
 |---------|------------|-------------|----------------------------------------------|
-| v1.0    | 2024-01-01 | hieu-jan     | Summary of QA Process or highlights important things   |
+| [v0.1](https://github.com/janhq/jan/wiki/QA-Script-Template/b5482d50fa1c680c9ee1b694eeb6c357185e6f66)   | 2024-01-01 | hieu-jan     | Summary of QA Process or highlights important things   |
 
 
 # QA Script

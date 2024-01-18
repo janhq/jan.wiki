@@ -7,7 +7,7 @@
 
 1. **Create Release Version QA Script**
    - For each release, generate a new QA Script based on the [QA Script Template](https://github.com/janhq/jan/wiki/QA-Script-Template).
-   For example, [Release 0.4.5 QA Script]()
+   For example, [Release 0.4.5 QA Script](https://github.com/janhq/jan/wiki/%5BRelease-0.4.5%5D-QA-Script)
 
 2. **Follow QA Script for Testing**
    - Follow the steps outlined in the QA Script for thorough testing of the release.

@@ -21,5 +21,5 @@ Welcome to Jan Wiki!
      ### 1. Users install app
      - [x] :key: Test for clear user installation instructions. (QA by hieu-jan)
      ```
-   - After all progress, the QA team member needs to fill in the QA history at the top of the QA Script.
+   - After all progress, the QA team member needs to fill in the QA history summary at the top of the QA Script with the revision version.
 

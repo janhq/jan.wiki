@@ -7,6 +7,7 @@
 
 1. **Create Release Version QA Script**
    - For each release, generate a new QA Script based on the [QA Script Template](https://github.com/janhq/jan/wiki/QA-Script-Template).
+   For example, [Release 0.4.5 QA Script]()
 
 2. **Follow QA Script for Testing**
    - Follow the steps outlined in the QA Script for thorough testing of the release.
@@ -18,4 +19,4 @@
      ### 1. Users install app
      - [x] :key: Test for clear user installation instructions. (QA by hieu-jan)
      ```
-   - After all progress, QA team member needs to fill in the QA history at the top of the QA Script.
+   - After all progress, the QA team member needs to fill in the QA history at the top of the QA Script.

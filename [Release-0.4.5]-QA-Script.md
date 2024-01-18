@@ -7,12 +7,6 @@
 
 # QA Script
 
-<ul>
-  <li>
-        <input type="checkbox" checked>
-        Foo
-  </li>
-</ul>
 
 ## A. Installation, Update, and Uninstallation
 ### 1. Users install app

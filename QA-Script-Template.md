@@ -83,7 +83,7 @@
 ### 4. Users can config instructions for the assistant.
 - [ ] Ensure there is a clear interface to input or change instructions for the assistant.
 - [ ] Test if the instructions set by the user are being followed by the assistant in subsequent conversations.
-- [ ] :key: Validate that changes to instructions are updated in real-time and do not require a restart of the application or session.
+- [ ] :key: Validate that changes to instructions are updated in real time and do not require a restart of the application or session.
 - [ ] :key: Confirm that the assistant's behavior changes in accordance with the new instructions provided.
 - [ ] :key: Check for the ability to reset instructions to default or clear them completely.
 - [ ] :key: Test the feature that allows users to save custom sets of instructions for different scenarios.
@@ -94,7 +94,7 @@
 # D. Hub
 **1. Users can discover recommended models (Jan ships with a few preconfigured model.json files)**
 - [ ] :key: Verify that recommended models are displayed prominently on the main page.
-- [ ] :key: Ensure that each model recommendations are consistent with the user’s activity and preferences.
+- [ ] :key: Ensure that each model's recommendations are consistent with the user’s activity and preferences.
 - [ ] Test the functionality of any filters that refine model recommendations.
 
 **2. Users can download models suitable for their devices, e.g. compatible with their RAM**
@@ -110,7 +110,7 @@
 - [ ] Validate the error handling for invalid or inaccessible URLs.
 
 **4. Users can add a new model to the Hub**
-- [ ] :key: Have clear instructions on so users can do their own.
+- [ ] :key: Have clear instructions so users can do their own.
 - [ ] :key: Ensure the new model updates after restarting the app.
 - [ ] Ensure it raises clear errors for users to fix the problem while adding a new model.
 
@@ -121,23 +121,23 @@
 - [ ] Check if starting another model stops the other model entirely.
 - [ ] Check the `Explore models` navigate correctly to the model panel.
 - [ ] :key: Check when deleting a model it will delete all the files on the user's computer.
-- [ ] The recommend tags should present right for the user's hardware.
+- [ ] The recommended tags should present right for the user's hardware.
 - [ ] Assess that the descriptions of models are accurate and informative.
 
 
 # E. System Monitor
 **1. Users can see disk and RAM utilization**
 - [ ] :key: Verify that the RAM and VRAM utilization graphs display accurate information.
-- [ ] :key: Check that the CPU usage is accurately reported in real-time.
+- [ ] :key: Check that the CPU usage is accurately reported in real time.
 - [ ] :key: Validate that the utilization percentages reflect the actual usage compared to the system's total available resources.
-- [ ] :key: Ensure that the system monitor updates dynamically as the models run and stop.
+- [ ] :key: Ensure that the system monitors updates dynamically as the models run and stop.
 
 **2. Users can start and stop models based on system health**
 - [ ] :key: Test the 'Start' action for a model to ensure it initiates and the system resource usage reflects this change.
 - [ ] :key: Verify the 'Stop' action for a model to confirm it ceases operation and frees up the system resources accordingly.
 - [ ] :key: Check the functionality that allows starting a model based on available system resources.
-- [ ] :key: Validate that the system prevents starting a new model if it would exceed safe resource utilization thresholds.
-- [ ] Ensure that the system provides warnings or recommendations when the resource utilization is high before starting new models.
+- [ ] :key: Validate that the system prevents starting a new model if it exceeds safe resource utilization thresholds.
+- [ ] Ensure that the system provides warnings or recommendations when resource utilization is high before starting new models.
 - [ ] Test the ease of accessing model settings from the system monitor for resource management.
 - [ ] Confirm that any changes in model status (start/stop) are logged or reported to the user for transparency.
 
@@ -150,7 +150,7 @@
 - [ ] Validate that all elements of the UI are compatible with the theme changes and maintain legibility and contrast.
 
 **2. Users change the extensions**
-- [ ] Confirm that the 'Extentions' tab lists all available plugins.
+- [ ] Confirm that the 'Extensions' tab lists all available plugins.
 - [ ] :key: Test the toggle switch for each plugin to ensure it enables or disables the plugin correctly.
 - [ ] Verify that plugin changes take effect without needing to restart the application unless specified.
 - [ ] :key: Check that the plugin's status ('Installed the latest version') updates accurately after any changes.
@@ -173,7 +173,3 @@
 - [ ] :key: Test that the application prevents the installation of incompatible or corrupt plugin files.
 - [ ] :key: Check that the user can uninstall or disable custom plugins as easily as pre-installed ones.
 - [ ] Verify that the application's performance remains stable after the installation of custom plugins.
-
-
-
-

@@ -16,7 +16,7 @@ Welcome to Jan Wiki!
 
 3. **Document QA Progress**
    For QA progress tracking, each QA team member should provide updates following the structure below
-   - Check the box `[ ]` if the task if this task doesn't have anyone tested yet, and add your name at the end of each completed item. 
+   - Check the box `[ ]` if the task doesn't have anyone tested yet, and add your name at the end of each completed item.
      ```
      ### 1. Users install app
      - [x] :key: Test for clear user installation instructions. (QA by hieu-jan)

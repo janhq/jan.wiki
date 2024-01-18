@@ -1,4 +1,21 @@
-## QA Progress
+# QA Progress
 
+## QA Script Template
 - [QA Script Template](https://github.com/janhq/jan/wiki/QA-Script-Template)
 
+## QA Progress Workflow
+
+1. **Create Release Version QA Script**
+   - For each release, generate a new QA Script based on the [QA Script Template](https://github.com/janhq/jan/wiki/QA-Script-Template).
+
+2. **Follow QA Script for Testing**
+   - Follow the steps outlined in the QA Script for thorough testing of the release.
+
+3. **Document QA Progress**
+   For QA progress tracking, each QA team member should provide updates following the structure below
+   - Check the box `[ ]` if the task if this task doesn't have anyone tested yet, and add your name at the end of each completed item. 
+     ```
+     ### 1. Users install app
+     - [x] :key: Test for clear user installation instructions. (QA by hieu-jan)
+     ```
+   - After all progress, QA team member needs to fill in the QA history at the top of the QA Script.

@@ -1,3 +1,3 @@
 Welcome to Jan Wiki!
 
-- DoD and DoR
+- [Definition of Done (DoD) and Definition of Ready (DoR)](https://github.com/janhq/jan/wiki/DoD-and-DoR)

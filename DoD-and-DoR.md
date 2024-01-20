@@ -55,60 +55,43 @@
 - [ ] **Automation run:** for regression testing purpose, to reduce manual testing effort for the same items each release on multiple OS.
 
 
-<div style="display: flex; justify-content: space-around; align-items: flex-start;">
+<!-- Three Rows -->
+<div style="display: flex; flex-direction: column;">
 
-  <!-- List 1 -->
-  <div style="flex-basis: 48%; text-align: right;">
+  <!-- Row 1: Current -->
+  <div style="text-align: left;">
 
 #### Current:
 Feature branch
-     &#8595;
-Nightly Build (Main)
-     <br>&#8595;
-Nightly Build (Main)
-     <br>&#8595;
-Stable (Main)
+     &#8594; Nightly Build (Main)
+     &#8594; Nightly Build (Main)
+     &#8594; Stable (Main)
 
   </div>
 
-  <!-- Arrow -->
-  <div style="flex-basis: 4%; display: flex; align-items: center; justify-content: center; flex-direction: column;">
-  </div>
+  <!-- Row 2: Git-Flow -->
+  <div style="text-align: left;">
 
-  <!-- List 2 -->
-  <div style="flex-basis: 48%; text-align: left;">
-
-#### Git-flow:
+#### Git-Flow:
 Feature branch
-     &#8595;
-Nightly Build (Dev branch)
-    <br>&#8595;
-Pre-release (Release Candidate Branch)
-     &#8595;
-Stable (Main)
+     &#8594; Nightly Build (Dev branch)
+     &#8594; Pre-release (Release Candidate Branch)
+     &#8594; Stable (Main)
 
   </div>
     
-  <!-- List 3 -->
-  <div style="flex-basis: 30%; text-align: left;">
+  <!-- Row 3: Tester -->
+  <div style="text-align: left;">
 
 #### Tester:
 Dev self-test
-     &#8595;
-QA/PM daily review new features
-     &#8595;
-Regression test on 2 OS (Team)
-     &#8595;
-Prod verification on the remaining OS (Team)
+     &#8594; QA/PM daily review new features
+     &#8594; Regression test on 2 OS (Team)
+     &#8594; Prod verification on the remaining OS (Team)
 
   </div>
 
 </div>
-
-
-
-
-
 
 
 

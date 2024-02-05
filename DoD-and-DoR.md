@@ -93,5 +93,8 @@ Dev self-test
 
 </div>
 
+![image](https://github.com/janhq/jan/assets/64197333/944f679f-7f7f-47fd-ae06-50a52e8f2406)
+
+
 
 

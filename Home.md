@@ -2,7 +2,7 @@
 ### Git flow: 
 - Default branch: dev
 - main -> release tag
-- Every new feature/ bug fix has to checkout from the default branch as dev. Then merge to dev with rebase and squash?
+- Every new feature/ bug fix has to checkout from the default branch as dev. Then merge to dev with rebase and squash.
 - Patch fix during regression -> main
 - Merge dev into main after released
 - Nightly Build will be based on the dev branch. Only during cut release phase, nightlyBuild will be based on Pre-release branch.
